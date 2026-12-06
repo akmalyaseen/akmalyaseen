@@ -21,7 +21,7 @@ I'm Akmal Yaseen, a Digital Marketing Specialist from Gilgit-Baltistan, Pakistan
 
 ## Portfolio
 
-- [Portfolio — Netlify](https://zingy-pegasus-81fd93.netlify.app/)
+- [Portfolio — Netlify](https://akmal-yaseen.netlify.app/)
 - [Portfolio — Vercel](https://akmal-yaseen.vercel.app/)
 - [Portfolio — GitHub Pages](https://akmalyaseen.github.io/akmal-yaseen-portfolio/)
 
